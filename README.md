@@ -1,4 +1,3 @@
-
 # Student Academic Performance and Risk Prediction System
 
 ## 1. Project Overview
